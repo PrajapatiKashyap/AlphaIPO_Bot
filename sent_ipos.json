@@ -1002,7 +1002,7 @@
   "Foodlink F&B Holdings": {
     "open_date": "2026-11-26",
     "close_date": "2026-11-30",
-    "last_gmp": "+0.52%",
+    "last_gmp": "+0.65%",
     "last_retail_sub": "7.31x",
     "new_ipo_alert_sent": true,
     "open_alert_sent": true,
@@ -1014,7 +1014,7 @@
   "Monomark Engineering": {
     "open_date": "",
     "close_date": "",
-    "last_gmp": "+26.92%",
+    "last_gmp": "+23.08%",
     "last_retail_sub": "N/A",
     "new_ipo_alert_sent": true,
     "open_alert_sent": true,
@@ -1026,7 +1026,7 @@
   "Integris Medtech": {
     "open_date": "2026-11-27",
     "close_date": "2026-12-01",
-    "last_gmp": "+9.51%",
+    "last_gmp": "+4.65%",
     "last_retail_sub": "N/A",
     "new_ipo_alert_sent": true,
     "open_alert_sent": false,
@@ -1039,7 +1039,7 @@
     "open_date": "2026-12-01",
     "close_date": "2026-12-03",
     "last_gmp": "+19.77%",
-    "last_retail_sub": "N/A",
+    "last_retail_sub": "8.47x",
     "new_ipo_alert_sent": true,
     "open_alert_sent": true,
     "closing_alert_sent": false,
@@ -1050,7 +1050,7 @@
   "Swara Baby Products": {
     "open_date": "",
     "close_date": "",
-    "last_gmp": "+1.8%",
+    "last_gmp": "+0.9%",
     "last_retail_sub": "N/A",
     "new_ipo_alert_sent": true,
     "open_alert_sent": true,
@@ -1062,9 +1062,9 @@
   "Tmc Transformers (India)": {
     "open_date": "2026-12-04",
     "close_date": "2026-12-08",
-    "last_gmp": "0.0%",
+    "last_gmp": "+3.89%",
     "last_retail_sub": "N/A",
-    "new_ipo_alert_sent": false,
+    "new_ipo_alert_sent": true,
     "open_alert_sent": false,
     "closing_alert_sent": false,
     "listing_alert_sent": false,
@@ -1074,13 +1074,37 @@
   "Encube Ethicals": {
     "open_date": "2026-12-03",
     "close_date": "2026-12-07",
-    "last_gmp": "+25.27%",
+    "last_gmp": "+27.55%",
     "last_retail_sub": "N/A",
     "new_ipo_alert_sent": true,
     "open_alert_sent": false,
     "closing_alert_sent": false,
     "listing_alert_sent": false,
     "update_alerts_enabled": true,
+    "update_alerts_permanently_disabled": false
+  },
+  "Gujarat Victory Forging": {
+    "open_date": "2026-12-07",
+    "close_date": "2026-12-09",
+    "last_gmp": "0.0%",
+    "last_retail_sub": "N/A",
+    "new_ipo_alert_sent": false,
+    "open_alert_sent": false,
+    "closing_alert_sent": false,
+    "listing_alert_sent": false,
+    "update_alerts_enabled": false,
+    "update_alerts_permanently_disabled": false
+  },
+  "Travelstack Tech": {
+    "open_date": "2026-12-04",
+    "close_date": "2026-12-08",
+    "last_gmp": "0.0%",
+    "last_retail_sub": "N/A",
+    "new_ipo_alert_sent": false,
+    "open_alert_sent": false,
+    "closing_alert_sent": false,
+    "listing_alert_sent": false,
+    "update_alerts_enabled": false,
     "update_alerts_permanently_disabled": false
   }
 }
