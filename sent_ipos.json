@@ -1014,7 +1014,7 @@
   "Monomark Engineering": {
     "open_date": "",
     "close_date": "",
-    "last_gmp": "+30.77%",
+    "last_gmp": "+27.69%",
     "last_retail_sub": "87.35x",
     "new_ipo_alert_sent": true,
     "open_alert_sent": true,
@@ -1026,7 +1026,7 @@
   "Integris Medtech": {
     "open_date": "2026-11-27",
     "close_date": "2026-12-01",
-    "last_gmp": "+3.17%",
+    "last_gmp": "+2.96%",
     "last_retail_sub": "0.32x",
     "new_ipo_alert_sent": true,
     "open_alert_sent": false,
@@ -1038,7 +1038,7 @@
   "Matangi Rubber": {
     "open_date": "2026-12-01",
     "close_date": "2026-12-03",
-    "last_gmp": "+13.66%",
+    "last_gmp": "+9.88%",
     "last_retail_sub": "115.63x",
     "new_ipo_alert_sent": true,
     "open_alert_sent": true,
@@ -1050,7 +1050,7 @@
   "Swara Baby Products": {
     "open_date": "",
     "close_date": "",
-    "last_gmp": "+0.18%",
+    "last_gmp": "+0.9%",
     "last_retail_sub": "0.30x",
     "new_ipo_alert_sent": true,
     "open_alert_sent": true,
@@ -1062,7 +1062,7 @@
   "Tmc Transformers (India)": {
     "open_date": "2026-12-04",
     "close_date": "2026-12-08",
-    "last_gmp": "+4.36%",
+    "last_gmp": "+4.98%",
     "last_retail_sub": "0.62x",
     "new_ipo_alert_sent": true,
     "open_alert_sent": false,
@@ -1074,7 +1074,7 @@
   "Encube Ethicals": {
     "open_date": "2026-12-03",
     "close_date": "2026-12-07",
-    "last_gmp": "+34.25%",
+    "last_gmp": "+34.7%",
     "last_retail_sub": "1.42x",
     "new_ipo_alert_sent": true,
     "open_alert_sent": true,
@@ -1086,7 +1086,7 @@
   "Gujarat Victory Forging": {
     "open_date": "2026-12-07",
     "close_date": "2026-12-09",
-    "last_gmp": "+10.53%",
+    "last_gmp": "+11.18%",
     "last_retail_sub": "N/A",
     "new_ipo_alert_sent": true,
     "open_alert_sent": false,
@@ -1110,7 +1110,7 @@
   "InCred Holdings": {
     "open_date": "",
     "close_date": "",
-    "last_gmp": "+3.08%",
+    "last_gmp": "+2.31%",
     "last_retail_sub": "N/A",
     "new_ipo_alert_sent": true,
     "open_alert_sent": true,
@@ -1122,7 +1122,7 @@
   "Mehta Hitech": {
     "open_date": "2026-12-08",
     "close_date": "2026-12-10",
-    "last_gmp": "+12.5%",
+    "last_gmp": "+12.08%",
     "last_retail_sub": "N/A",
     "new_ipo_alert_sent": true,
     "open_alert_sent": false,
@@ -1134,7 +1134,7 @@
   "Milestone Gears": {
     "open_date": "2026-12-08",
     "close_date": "2026-12-10",
-    "last_gmp": "+4.5%",
+    "last_gmp": "+1.8%",
     "last_retail_sub": "N/A",
     "new_ipo_alert_sent": true,
     "open_alert_sent": false,
@@ -1146,6 +1146,18 @@
   "Veritas Finance": {
     "open_date": "2026-12-09",
     "close_date": "2026-12-11",
+    "last_gmp": "+1.99%",
+    "last_retail_sub": "N/A",
+    "new_ipo_alert_sent": true,
+    "open_alert_sent": false,
+    "closing_alert_sent": false,
+    "listing_alert_sent": false,
+    "update_alerts_enabled": false,
+    "update_alerts_permanently_disabled": false
+  },
+  "Social Worth Technologies": {
+    "open_date": "2026-12-10",
+    "close_date": "2026-12-14",
     "last_gmp": "0.0%",
     "last_retail_sub": "N/A",
     "new_ipo_alert_sent": false,
