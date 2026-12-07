@@ -1038,7 +1038,7 @@
   "Matangi Rubber": {
     "open_date": "2026-12-01",
     "close_date": "2026-12-03",
-    "last_gmp": "+9.88%",
+    "last_gmp": "+6.98%",
     "last_retail_sub": "115.63x",
     "new_ipo_alert_sent": true,
     "open_alert_sent": true,
@@ -1074,11 +1074,11 @@
   "Encube Ethicals": {
     "open_date": "2026-12-03",
     "close_date": "2026-12-07",
-    "last_gmp": "+34.7%",
+    "last_gmp": "+33.49%",
     "last_retail_sub": "1.42x",
     "new_ipo_alert_sent": true,
     "open_alert_sent": true,
-    "closing_alert_sent": false,
+    "closing_alert_sent": true,
     "listing_alert_sent": false,
     "update_alerts_enabled": true,
     "update_alerts_permanently_disabled": false
@@ -1089,7 +1089,7 @@
     "last_gmp": "+11.18%",
     "last_retail_sub": "N/A",
     "new_ipo_alert_sent": true,
-    "open_alert_sent": false,
+    "open_alert_sent": true,
     "closing_alert_sent": false,
     "listing_alert_sent": false,
     "update_alerts_enabled": true,
@@ -1110,7 +1110,7 @@
   "InCred Holdings": {
     "open_date": "",
     "close_date": "",
-    "last_gmp": "+2.31%",
+    "last_gmp": "+1.92%",
     "last_retail_sub": "N/A",
     "new_ipo_alert_sent": true,
     "open_alert_sent": true,
@@ -1146,7 +1146,7 @@
   "Veritas Finance": {
     "open_date": "2026-12-09",
     "close_date": "2026-12-11",
-    "last_gmp": "+1.99%",
+    "last_gmp": "+1.42%",
     "last_retail_sub": "N/A",
     "new_ipo_alert_sent": true,
     "open_alert_sent": false,
@@ -1156,6 +1156,18 @@
     "update_alerts_permanently_disabled": false
   },
   "Social Worth Technologies": {
+    "open_date": "2026-12-10",
+    "close_date": "2026-12-14",
+    "last_gmp": "0.0%",
+    "last_retail_sub": "N/A",
+    "new_ipo_alert_sent": false,
+    "open_alert_sent": false,
+    "closing_alert_sent": false,
+    "listing_alert_sent": false,
+    "update_alerts_enabled": false,
+    "update_alerts_permanently_disabled": false
+  },
+  "Lalbaba Engineering": {
     "open_date": "2026-12-10",
     "close_date": "2026-12-14",
     "last_gmp": "0.0%",
