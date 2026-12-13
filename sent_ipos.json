@@ -1110,7 +1110,7 @@
   "InCred Holdings": {
     "open_date": "",
     "close_date": "",
-    "last_gmp": "+0.65%",
+    "last_gmp": "+0.58%",
     "last_retail_sub": "0.91x",
     "new_ipo_alert_sent": true,
     "open_alert_sent": true,
@@ -1122,7 +1122,7 @@
   "Mehta Hitech": {
     "open_date": "2026-12-08",
     "close_date": "2026-12-10",
-    "last_gmp": "+10.0%",
+    "last_gmp": "+10.42%",
     "last_retail_sub": "35.41x",
     "new_ipo_alert_sent": true,
     "open_alert_sent": true,
@@ -1134,7 +1134,7 @@
   "Milestone Gears": {
     "open_date": "2026-12-08",
     "close_date": "2026-12-10",
-    "last_gmp": "+0.23%",
+    "last_gmp": "+0.9%",
     "last_retail_sub": "0.34x",
     "new_ipo_alert_sent": true,
     "open_alert_sent": false,
@@ -1158,7 +1158,7 @@
   "Social Worth Technologies": {
     "open_date": "2026-12-10",
     "close_date": "2026-12-14",
-    "last_gmp": "+2.23%",
+    "last_gmp": "+2.51%",
     "last_retail_sub": "0.07x",
     "new_ipo_alert_sent": true,
     "open_alert_sent": false,
@@ -1170,7 +1170,7 @@
   "Lalbaba Engineering": {
     "open_date": "2026-12-10",
     "close_date": "2026-12-14",
-    "last_gmp": "+18.96%",
+    "last_gmp": "+19.67%",
     "last_retail_sub": "1.97x",
     "new_ipo_alert_sent": true,
     "open_alert_sent": true,
@@ -1182,7 +1182,7 @@
   "Atomberg Technologies": {
     "open_date": "2026-12-11",
     "close_date": "2026-12-15",
-    "last_gmp": "+39.37%",
+    "last_gmp": "+47.24%",
     "last_retail_sub": "4.94x",
     "new_ipo_alert_sent": true,
     "open_alert_sent": true,
@@ -1194,7 +1194,7 @@
   "OYO": {
     "open_date": "2026-12-11",
     "close_date": "2026-12-15",
-    "last_gmp": "+3.46%",
+    "last_gmp": "+4.23%",
     "last_retail_sub": "0.52x",
     "new_ipo_alert_sent": true,
     "open_alert_sent": false,
@@ -1206,7 +1206,7 @@
   "Svatantra Microfin": {
     "open_date": "",
     "close_date": "",
-    "last_gmp": "+5.45%",
+    "last_gmp": "+4.55%",
     "last_retail_sub": "N/A",
     "new_ipo_alert_sent": true,
     "open_alert_sent": true,
@@ -1254,9 +1254,9 @@
   "Appl Containers": {
     "open_date": "2026-12-17",
     "close_date": "2026-12-21",
-    "last_gmp": "0.0%",
+    "last_gmp": "+2.2%",
     "last_retail_sub": "N/A",
-    "new_ipo_alert_sent": false,
+    "new_ipo_alert_sent": true,
     "open_alert_sent": false,
     "closing_alert_sent": false,
     "listing_alert_sent": false,
@@ -1266,13 +1266,37 @@
   "Sillverton Industries": {
     "open_date": "2026-12-16",
     "close_date": "2026-12-18",
-    "last_gmp": "+13.89%",
+    "last_gmp": "+9.72%",
     "last_retail_sub": "N/A",
     "new_ipo_alert_sent": true,
     "open_alert_sent": false,
     "closing_alert_sent": false,
     "listing_alert_sent": false,
     "update_alerts_enabled": true,
+    "update_alerts_permanently_disabled": false
+  },
+  "Carlsberg India": {
+    "open_date": "2026-12-17",
+    "close_date": "2026-12-21",
+    "last_gmp": "0.0%",
+    "last_retail_sub": "N/A",
+    "new_ipo_alert_sent": false,
+    "open_alert_sent": false,
+    "closing_alert_sent": false,
+    "listing_alert_sent": false,
+    "update_alerts_enabled": false,
+    "update_alerts_permanently_disabled": false
+  },
+  "Ujin Pharma": {
+    "open_date": "2026-12-17",
+    "close_date": "2026-12-21",
+    "last_gmp": "0.0%",
+    "last_retail_sub": "N/A",
+    "new_ipo_alert_sent": false,
+    "open_alert_sent": false,
+    "closing_alert_sent": false,
+    "listing_alert_sent": false,
+    "update_alerts_enabled": false,
     "update_alerts_permanently_disabled": false
   }
 }
