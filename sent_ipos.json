@@ -1110,7 +1110,7 @@
   "InCred Holdings": {
     "open_date": "",
     "close_date": "",
-    "last_gmp": "+0.38%",
+    "last_gmp": "-2.31%",
     "last_retail_sub": "0.91x",
     "new_ipo_alert_sent": true,
     "open_alert_sent": true,
@@ -1158,7 +1158,7 @@
   "Social Worth Technologies": {
     "open_date": "2026-12-10",
     "close_date": "2026-12-14",
-    "last_gmp": "+1.26%",
+    "last_gmp": "+0.84%",
     "last_retail_sub": "0.61x",
     "new_ipo_alert_sent": true,
     "open_alert_sent": false,
@@ -1170,7 +1170,7 @@
   "Lalbaba Engineering": {
     "open_date": "2026-12-10",
     "close_date": "2026-12-14",
-    "last_gmp": "+22.99%",
+    "last_gmp": "+24.17%",
     "last_retail_sub": "16.92x",
     "new_ipo_alert_sent": true,
     "open_alert_sent": true,
@@ -1182,8 +1182,8 @@
   "Atomberg Technologies": {
     "open_date": "2026-12-11",
     "close_date": "2026-12-15",
-    "last_gmp": "+40.94%",
-    "last_retail_sub": "30.67x",
+    "last_gmp": "+44.88%",
+    "last_retail_sub": "82.54x",
     "new_ipo_alert_sent": true,
     "open_alert_sent": true,
     "closing_alert_sent": true,
@@ -1194,19 +1194,19 @@
   "OYO": {
     "open_date": "2026-12-11",
     "close_date": "2026-12-15",
-    "last_gmp": "+1.92%",
-    "last_retail_sub": "1.46x",
+    "last_gmp": "+0.38%",
+    "last_retail_sub": "2.88x",
     "new_ipo_alert_sent": true,
     "open_alert_sent": false,
     "closing_alert_sent": false,
     "listing_alert_sent": false,
     "update_alerts_enabled": false,
-    "update_alerts_permanently_disabled": false
+    "update_alerts_permanently_disabled": true
   },
   "Svatantra Microfin": {
     "open_date": "",
     "close_date": "",
-    "last_gmp": "+4.55%",
+    "last_gmp": "+1.82%",
     "last_retail_sub": "N/A",
     "new_ipo_alert_sent": true,
     "open_alert_sent": true,
@@ -1230,13 +1230,13 @@
   "Anjali Labtech": {
     "open_date": "2026-12-18",
     "close_date": "2026-12-22",
-    "last_gmp": "0.0%",
+    "last_gmp": "+54.73%",
     "last_retail_sub": "N/A",
-    "new_ipo_alert_sent": false,
+    "new_ipo_alert_sent": true,
     "open_alert_sent": false,
     "closing_alert_sent": false,
     "listing_alert_sent": false,
-    "update_alerts_enabled": false,
+    "update_alerts_enabled": true,
     "update_alerts_permanently_disabled": false
   },
   "NDR InvIT Trust InvIT": {
@@ -1266,10 +1266,10 @@
   "Sillverton Industries": {
     "open_date": "2026-12-16",
     "close_date": "2026-12-18",
-    "last_gmp": "+12.5%",
+    "last_gmp": "+13.89%",
     "last_retail_sub": "N/A",
     "new_ipo_alert_sent": true,
-    "open_alert_sent": false,
+    "open_alert_sent": true,
     "closing_alert_sent": false,
     "listing_alert_sent": false,
     "update_alerts_enabled": true,
@@ -1278,7 +1278,7 @@
   "Carlsberg India": {
     "open_date": "2026-12-17",
     "close_date": "2026-12-21",
-    "last_gmp": "+23.29%",
+    "last_gmp": "+23.76%",
     "last_retail_sub": "N/A",
     "new_ipo_alert_sent": true,
     "open_alert_sent": false,
